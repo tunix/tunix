@@ -40,5 +40,5 @@
 
 ---
 
-> _"Platform Engineering is about empowering teams to move fast and safely."_
+> _"quis custodiet ipsos custodes?"_
 > — Alper Kanat
