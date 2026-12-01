@@ -40,5 +40,7 @@
 
 ---
 
-> _"quis custodiet ipsos custodes?"_
+## 💬 Favourite Quote
+
+> _"Quis custodiet ipsos custodes?"_
 > — Alper Kanat
